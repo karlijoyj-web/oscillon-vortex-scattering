@@ -1,0 +1,61 @@
+{
+  "experiment": "Door 3 — Catalytic Soliton Computing in 2+1D Coupled Scalar-Superfluid PDE",
+  "date_sealed": "2026-12-01",
+  "pde": {
+    "scalar": "d_tt phi = lap(phi) + phi*(-1 + phi^2*(1 - 1.08*phi^2) - 2*g*|psi|^2)",
+    "superfluid": "i d_t psi = [-0.5*lap + u*(|psi|^2 - 1) + g*phi^2] psi",
+    "u": 0.05,
+    "g": 0.05,
+    "n0": 1.0,
+    "sound_speed_cs": 0.22360679775,
+    "healing_length_xi": 3.16227766017,
+    "rest_bar_checkpoint": "inputs/wide.bin (age 80,000 verified rotating m=2 bar, L=256, n=512, dx=0.5; fine check inputs/fine.bin dx=0.25)"
+  },
+  "calibration_known_before_sealing": {
+    "single_vortex_L128_v20_b8": "Exact match to the GPT-6.2 Astra flyby/RESULT.md: entry=176, closest=4.858 at t=208, exit=318, L20 flips -17.66 -> +27.26 (CCW), alpha2=0.662, exit v=(-0.060,-0.037), |v|=0.071.",
+    "single_vortex_L256_antipodal_v20_b8": "Exits to (-19.31,+7.11) at t=600 (d=22.8), L20=+18.98, alpha2=0.526, |v|=0.059; stationary vortex kicked from (0,0) to (-2.05,-7.80).",
+    "free_fluid_cruise": "At g=0.05, uniform BEC slowly damps moving bar spin (v=0.20: L20=-17.66 -> -0.98 by t=400); supersonic launch v>=0.35 triggers bow-wave shock spin reversal even with zero vortices.",
+    "zero_untested_before_seal": "No 2-vortex (Test 1), multi-vortex cascade (Test 2), CCW-bar-vs-vortex, or 2-bar (Test 3) runs have been executed prior to sealing this file."
+  },
+  "scoring_criteria": {
+    "numerical_pass": "all_cores_intact (cores == 2*n_pairs, sum_q == 0), max_rel_H < 0.002, max_rel_N < 1e-8",
+    "clean_CW_bit": "L20 < -5.0 and time-averaged omega2 < -0.003 and alpha2 > 0.20",
+    "clean_CCW_bit": "L20 > +5.0 and time-averaged omega2 > +0.003 and alpha2 > 0.20",
+    "clean_escape": "post-encounter separation d > 20.0 units and increasing, after closest approach d_min < 12.0",
+    "orbital_capture": "remains within d < 18.0 for >= 400 time units after closest approach (or swings back inside d < 12.0)"
+  },
+  "predictions": {
+    "P0_null_controls": {
+      "statement": "Across Tests 1, 2, and 3, uncoupled (g=0) runs produce straight ballistic trajectories, conserved initial spin (|L20 - L20_init| < 1.5), zero flips, and zero Bar1->Bar2 switching. Zero-winding erased-phase (g=0.05, psi=|psi|) runs maintain 0 detected cores throughout, produce zero spin flips to CCW (L20 < +3 throughout), zero orbital capture, and zero vortex-memory switching of Bar 2.",
+      "falsified_if": "Any erased-phase control produces a clean CCW spin flip (L20 > +5, alpha2 > 0.25), orbital capture, or switches Bar 2 between capture and escape."
+    },
+    "P1_test1_double_flip_v20": {
+      "statement": "In Test 1 at baseline v=0.20, b=+8 (CW bar -> V1(+1) -> clear water d1>18 -> V2), placing opposite-winding V2(-1) on the mirror-flip side (right of outgoing ray) WILL reverse the flipped CCW bar's spin back toward CW (L20 drops from >+15 to <-5), DEMONSTRATING the double-flip torque; HOWEVER, because V1 taxes translational speed down to ~0.06-0.08 (below capture threshold), the bar WILL BE CAPTURED by V2 rather than cleanly escaping past d2>20 intact.",
+      "falsified_if": "Either (a) opposite-winding V2(-1) fails to reverse spin back below L20 < -5, OR (b) the bar reverses back to CW AND cleanly escapes past d2 > 20 intact (which would be an even stronger catalytic NOT o NOT hit!)."
+    },
+    "P2_test1_winding_asymmetry": {
+      "statement": "Replacing V2(-1) with same-winding V2(+1) at the matched Vortex-2 intercept breaks the mirror-symmetric NOT o NOT reversal: V2(+1) acts chirally differently from V2(-1), failing to cleanly flip CCW back to CW (L20 stays > -3 or opposite deflection/orbit handedness).",
+      "falsified_if": "Same-winding V2(+1) produces the same clean CCW -> CW reversal and escape as opposite-winding V2(-1)."
+    },
+    "P3_test1_fast_grazing_attempt": {
+      "statement": "Launching faster (v=0.26..0.28) at wider grazing impact parameter (b=11..13) cannot beat the Landau sound-speed ceiling (c_s=0.2236): startup fluid drag caps dressed speed around ~0.14-0.16, so a bar either flips strongly at V1 and drops below escape speed before clearing V2, or passes too wide to cleanly flip at both gates. Thus clean escape-preserving NOT o NOT = Identity will NOT succeed at both gates in one unboosted pass at u=0.05, g=0.05.",
+      "falsified_if": "A fast/grazing launch executes CW -> CCW (clear water d1>18) -> CW (clear water d2>20) with alpha2>0.25 and all vortices intact."
+    },
+    "P4_test2_energy_tax_and_cascade_limit": {
+      "statement": "In the multi-vortex cascade gauntlet (slalom of 3-4 vortices across v=0.20, 0.26, 0.32), each deep spin-flip encounter taxes >= 0.8 energy units from translational kinetic energy (cutting speed by >= 40%) while temporarily boosting oval strength (alpha2 up to 0.55-0.75). The cascade hits a hard limit of N_max = 1 clean flip-and-escape gate (at most 2 if a narrow grazing window exists), terminating by orbital capture (kinetic energy exhaustion) rather than soliton dissolution (bar energy E_bar remains > 85% of initial throughout).",
+      "falsified_if": "Either a single unboosted bar completes >= 3 consecutive clean spin flips with escape, OR the m=2 bar dissolves (E_bar < 60% or alpha2 permanently < 0.05) before capture."
+    },
+    "P5_test3_controlled_gate_presence": {
+      "statement": "Vortex Memory Controlled Gate (Bar 1 Absent vs Present): Bar 1 (CW, v=0.20, x1=+8) kicks the stationary +1 target vortex by >= 3.0 units (permanent recoil drift) while keeping its +1 charge intact and staying >= 20 units clear of Bar 2. Trailing Bar 2 along a fixed lane (x2 near bifurcation, e.g., x2=-2 or x2=+9) switches cleanly between two discrete outcomes (e.g., opposite spin sign |Delta L20| > 15 AND/OR capture vs escape with final separation > 15 units), while both off and erased controls show zero switching.",
+      "falsified_if": "Bar 2 yields the same spin sign and same escape/capture outcome regardless of Bar 1 presence across the tested bifurcation lanes, OR Bar 1 collides directly with Bar 2 (min distance < 18), OR the erased control produces the same switch."
+    },
+    "P6_test3_controlled_gate_spin": {
+      "statement": "Spin-Controlled 2-Bit Gate (Bar 1 = CW vs Bar 1 = CCW on the identical input lane x1=+8): Bar 1's internal spin bit changes its interaction with the +1 vortex enough to imprint a distinct vortex recoil shift (|Delta r_vortex| >= 1.0 unit), testing whether Bar 1's spin bit alone (without changing Bar 1 presence!) can switch Bar 2's discrete outcome on a tuned lane. We predict a measurable vortex-memory difference >= 1.0 unit; full discrete Bar 2 bit-flip from spin alone is borderline (~50% chance) and will be scored strictly.",
+      "falsified_if": "CW and CCW Bar 1 leave the vortex within < 0.5 units of each other and produce identical Bar 2 trajectories."
+    },
+    "P7_fine_grid_verification": {
+      "statement": "All confirmed positive hits (including Test 3 controlled gate switch and any Test 1 spin-reversal hit) survive halved-grid / quartered-timestep verification (dx=0.25, dt=0.0125) with identical discrete outcome, intact vortex cores, max_rel_H < 0.001, and max_rel_N < 1e-9.",
+      "falsified_if": "Any claimed hit reverses outcome, loses/nucleates vortex cores, or fails energy/norm conservation at dx=0.25."
+    }
+  }
+}

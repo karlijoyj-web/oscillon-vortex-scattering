@@ -1,0 +1,3 @@
+# A common late window in the wider box
+
+The wide CW/+1 first pass reached radius 15 with positive spin. Its largest outgoing separation through T = 1,400 was 22.34 at T = 1,213, and it was back to 18.59 when that run ended. The wide CCW/+1 bar had already crossed 25 on its first outward leg. Before continuing the wide CW/+1 launch, I predict it will re-enter 10 by T = 2,400. I am less confident that it will stay for the requisite 600 units and a full lap. Use the same T = 3,200 ceiling, distant-partner cutoff, matched wide coupling-off control and per-visit score as for the original-box return. Disclose any 25-unit crossing reached before a re-entry separately from the common T = 1,400 comparison.

@@ -1,0 +1,21 @@
+{
+  "L": 128.0,
+  "dx": 0.25,
+  "energy_fraction": 0.9713913744021182,
+  "ground_residual": 5.6976817307177047e-11,
+  "mesh": "fine",
+  "mixing": "before",
+  "original_launch_sha256": "ace3301d2f8d8544f721e9df8cdb1a698e88262821c906f9a41e0233a8a76888",
+  "parity_error": 2.8449465006019636e-15,
+  "px_over_e": -1.669842953137845e-19,
+  "py_over_e": 0.19979468453669894,
+  "rest_sha256": "a240cdb3a8cc74c0ec73b0da8010b4702bae15aad82b15ea6f83cf6971605a62",
+  "case": "plus",
+  "backend": "rows",
+  "dt": 0.0125,
+  "near_charge": 1,
+  "partner_x": -48.0,
+  "density_sha256": "57ea14e800b502dfb9a70f1c58942baa3028b4b21cea1add0c86bcb48fe7c116",
+  "density_erasure_error": 0.0,
+  "launch_sha256": "57a7ed1332fcf71029875f9ce691dfdca1a8510517d7caaf9d720245eb0dc89d"
+}

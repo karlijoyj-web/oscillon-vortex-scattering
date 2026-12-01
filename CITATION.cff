@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Oscillon–vortex scattering"
+type: dataset
+authors:
+  - given-names: "Karli"
+    family-names: "J."
+date-released: 2026-12-01
+url: "https://github.com/karlijoyj-web/oscillon-vortex-scattering"
+notes: >-
+  Karli J. directed the experiments. GPT-6.2 Astra (OpenAI) ran the flyby
+  and spin-transfer studies and the independent numerical checks. Gemini 4
+  Neon (Google) ran the originating double-flip and fission experiments.
+  Claude Opus 5.5 (Anthropic) supplied the standing-bar prediction and
+  reviewed the related literature.

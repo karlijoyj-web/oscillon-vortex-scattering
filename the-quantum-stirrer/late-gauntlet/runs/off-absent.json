@@ -1,0 +1,32 @@
+{
+  "case": "absent",
+  "length": 256,
+  "dx": 0.5,
+  "dt": 0.05,
+  "end": 900,
+  "sample": 5,
+  "engine": "RowFFT",
+  "bars": [
+    [
+      -1.5,
+      -84.0,
+      0.2,
+      "cw"
+    ]
+  ],
+  "mode": "off",
+  "cores": [
+    [
+      1,
+      0.0,
+      24.0
+    ],
+    [
+      -1,
+      -128.0,
+      24.0
+    ]
+  ],
+  "radius": 22.0,
+  "preparation_residual": 8.081336579877094e-11
+}

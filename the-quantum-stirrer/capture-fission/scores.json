@@ -1,0 +1,974 @@
+{
+  "runs": {
+    "base-cw": {
+      "release": {
+        "spin": "cw",
+        "mode": "on",
+        "dx": 0.5,
+        "dt": 0.05,
+        "length": 256,
+        "end": 1400,
+        "sample": 10,
+        "prep_residual": 4.95252122189975e-11,
+        "engine": "ParallelStep",
+        "threads": 2,
+        "bar": [
+          10.0,
+          -36.0
+        ],
+        "speed": 0.28,
+        "target": [
+          0.0,
+          0.0
+        ],
+        "partner": [
+          -128.0,
+          0.0
+        ]
+      },
+      "cores_intact": true,
+      "max_relative_H": 0.0001861548051297346,
+      "max_relative_N": 1.866062859789963e-12,
+      "max_high_k": 1.9030374812277703e-14,
+      "two_islands": [
+        [
+          380,
+          1400
+        ]
+      ],
+      "lower_threshold_two": [
+        [
+          390,
+          1400
+        ]
+      ],
+      "upper_threshold_two": [
+        [
+          380,
+          1400
+        ]
+      ],
+      "jointly_passing": [
+        [
+          420,
+          1400
+        ]
+      ],
+      "qualified_at": 920,
+      "at_1000": {
+        "lumps": {
+          "far": {
+            "E": 45.029393243006254,
+            "tight": 0.9960433866206936,
+            "L": 0.02080249339617346,
+            "alpha": 0.013791006220884888,
+            "x": -79.14274167284229,
+            "y": 16.43199046236336,
+            "vortex_distance": 82.22783498040371
+          },
+          "near": {
+            "E": 40.644699214499994,
+            "tight": 0.9953989067788427,
+            "L": 0.33345446208224216,
+            "alpha": 0.08262178562420147,
+            "x": -3.85185490330592,
+            "y": -14.31604287938788,
+            "vortex_distance": 2.7344456456646933
+          }
+        },
+        "scalar": 87.18703854930928,
+        "localized": 85.67409245750625,
+        "fraction_of_scalar": 0.982647121441711,
+        "fraction_of_launch": 0.9607489938644593,
+        "separation": 81.3274811175693
+      },
+      "final": {
+        "lumps": {
+          "far": {
+            "E": 43.819511811015076,
+            "tight": 0.9959734195605509,
+            "L": 0.1727679967423219,
+            "alpha": 0.06957562434511302,
+            "x": -122.58239874206512,
+            "y": 12.942171822776402,
+            "vortex_distance": 124.0067566815501
+          },
+          "near": {
+            "E": 41.60854476663812,
+            "tight": 0.9962214621046298,
+            "L": -0.04964053500913401,
+            "alpha": 0.06494942778805511,
+            "x": 0.09538727002745873,
+            "y": -13.851415001849446,
+            "vortex_distance": 2.141510246028036
+          }
+        },
+        "scalar": 87.03582218525011,
+        "localized": 85.4280565776532,
+        "fraction_of_scalar": 0.9815275415658751,
+        "fraction_of_launch": 0.9579899483088776,
+        "separation": 125.56964392621946
+      },
+      "launch_scalar": 89.17427236941035,
+      "signed_probes": [
+        {
+          "min": -0.958575868439879,
+          "max": 0.9607026085759517,
+          "rising_crossings": 6,
+          "period": 6.444623392145422
+        },
+        {
+          "min": -0.9703633184676483,
+          "max": 0.9774383773201262,
+          "rising_crossings": 6,
+          "period": 6.526070206660779
+        }
+      ],
+      "resolved_daughters": {
+        "start": 420,
+        "end": 1400,
+        "max_near_distance": 3.50305709650248,
+        "min_far_distance": 26.893672137656896,
+        "near_is_lighter_samples": 99,
+        "samples": 99
+      },
+      "max_difference_from_neon": {
+        "through": 1400,
+        "samples": 141,
+        "different_counts": 0,
+        "scalar_energy": 4.989453671555566e-05,
+        "d1_center": 6.689044020435024e-05,
+        "d1_energy": 8.567917343782483e-05,
+        "d2_center": 6.222823893048167e-05,
+        "d2_energy": 6.993901491370025e-05,
+        "target_center": 6.554446306904668e-05
+      }
+    },
+    "base-ccw": {
+      "release": {
+        "spin": "ccw",
+        "mode": "on",
+        "dx": 0.5,
+        "dt": 0.05,
+        "length": 256,
+        "end": 1400,
+        "sample": 10,
+        "prep_residual": 4.952770370881361e-11,
+        "engine": "ParallelStep",
+        "threads": 2,
+        "bar": [
+          10.0,
+          -36.0
+        ],
+        "speed": 0.28,
+        "target": [
+          0.0,
+          0.0
+        ],
+        "partner": [
+          -128.0,
+          0.0
+        ]
+      },
+      "cores_intact": true,
+      "max_relative_H": 0.00014608509198277275,
+      "max_relative_N": 1.8822721159494904e-12,
+      "max_high_k": 1.97670741228493e-14,
+      "two_islands": [],
+      "lower_threshold_two": [],
+      "upper_threshold_two": [],
+      "jointly_passing": [],
+      "qualified_at": null,
+      "at_1000": {
+        "lumps": {
+          "bar": {
+            "E": 83.27220057437444,
+            "tight": 0.9748936648796218,
+            "L": 5.848826243525632,
+            "alpha": 0.3833799315585914,
+            "x": 2.623365883441437,
+            "y": -4.24010634438558,
+            "vortex_distance": 8.79884380045328
+          }
+        },
+        "scalar": 86.44914581944624,
+        "localized": 83.27220057437444,
+        "fraction_of_scalar": 0.9632507040415758,
+        "fraction_of_launch": 0.933814186107555,
+        "separation": null
+      },
+      "final": {
+        "lumps": {
+          "bar": {
+            "E": 81.62302636740323,
+            "tight": 0.9749809358282946,
+            "L": 9.44954195289271,
+            "alpha": 0.3814979067865535,
+            "x": 4.93410709856073,
+            "y": -18.45955720729725,
+            "vortex_distance": 6.402438907399121
+          }
+        },
+        "scalar": 84.98129642964821,
+        "localized": 81.62302636740323,
+        "fraction_of_scalar": 0.9604822448781406,
+        "fraction_of_launch": 0.915320351920275,
+        "separation": null
+      },
+      "launch_scalar": 89.17427236941045,
+      "signed_probes": [
+        {
+          "min": -0.9497124294869521,
+          "max": 0.952031903126747,
+          "rising_crossings": 6,
+          "period": 6.564326159303914
+        }
+      ],
+      "max_difference_from_neon": {
+        "through": 1400,
+        "samples": 141,
+        "different_counts": 0,
+        "scalar_energy": 4.9903582194588125e-05,
+        "d1_center": 6.734641278737609e-05,
+        "d1_energy": 6.732736868286793e-05,
+        "target_center": 6.461995058683197e-05
+      }
+    },
+    "wide-cw": {
+      "release": {
+        "spin": "cw",
+        "mode": "on",
+        "dx": 0.5,
+        "dt": 0.05,
+        "length": 512,
+        "end": 1400,
+        "sample": 10,
+        "prep_residual": 5.177692550016122e-11,
+        "engine": "ParallelStep",
+        "threads": 3,
+        "bar": [
+          10.0,
+          -36.0
+        ],
+        "speed": 0.28,
+        "target": [
+          0.0,
+          0.0
+        ],
+        "partner": [
+          -256.0,
+          0.0
+        ]
+      },
+      "cores_intact": true,
+      "max_relative_H": 0.00018562970441482474,
+      "max_relative_N": 3.7414515929867775e-13,
+      "max_high_k": 1.9369715253361765e-14,
+      "two_islands": [
+        [
+          390,
+          1400
+        ]
+      ],
+      "lower_threshold_two": [
+        [
+          400,
+          1400
+        ]
+      ],
+      "upper_threshold_two": [
+        [
+          380,
+          1400
+        ]
+      ],
+      "jointly_passing": [
+        [
+          430,
+          1400
+        ]
+      ],
+      "qualified_at": 930,
+      "at_1000": {
+        "lumps": {
+          "far": {
+            "E": 46.44051740050824,
+            "tight": 0.9956538003020804,
+            "L": 0.05708809816486493,
+            "alpha": 0.024095411637921237,
+            "x": -74.00435703261888,
+            "y": 14.536520910369518,
+            "vortex_distance": 74.55039834495311
+          },
+          "near": {
+            "E": 39.458830509652465,
+            "tight": 0.9962086285539231,
+            "L": 0.29552613851069054,
+            "alpha": 0.09895786050629216,
+            "x": -4.046311451144021,
+            "y": -7.3671072364275005,
+            "vortex_distance": 2.5148809573220103
+          }
+        },
+        "scalar": 87.20179918123648,
+        "localized": 85.89934791016071,
+        "fraction_of_scalar": 0.9850639403853491,
+        "fraction_of_launch": 0.9632750077770971,
+        "separation": 73.3068691704459
+      },
+      "final": {
+        "lumps": {
+          "far": {
+            "E": 44.29344672063166,
+            "tight": 0.9953633249377795,
+            "L": 0.023706258544414105,
+            "alpha": 0.01823697271124796,
+            "x": -113.30568588845139,
+            "y": 8.841966969647672,
+            "vortex_distance": 112.4367061267068
+          },
+          "near": {
+            "E": 40.6396280568426,
+            "tight": 0.9978449242035298,
+            "L": 0.05729605753154843,
+            "alpha": 0.0435133663573937,
+            "x": -1.5085860297610054,
+            "y": -5.997800619831537,
+            "vortex_distance": 1.8018725531553932
+          }
+        },
+        "scalar": 86.28260105454102,
+        "localized": 84.93307477747425,
+        "fraction_of_scalar": 0.9843592304755195,
+        "fraction_of_launch": 0.952439224013327,
+        "separation": 112.77770275601355
+      },
+      "launch_scalar": 89.17427236941033,
+      "signed_probes": [
+        {
+          "min": -0.957209816667538,
+          "max": 0.9601432203026057,
+          "rising_crossings": 6,
+          "period": 6.439313657712478
+        },
+        {
+          "min": -0.9704836984866694,
+          "max": 0.9751330386101034,
+          "rising_crossings": 6,
+          "period": 6.525070012448964
+        }
+      ],
+      "resolved_daughters": {
+        "start": 430,
+        "end": 1400,
+        "max_near_distance": 3.442701178589634,
+        "min_far_distance": 26.40035777405432,
+        "near_is_lighter_samples": 98,
+        "samples": 98
+      },
+      "max_difference_from_neon": {
+        "through": 1400,
+        "samples": 141,
+        "different_counts": 0,
+        "scalar_energy": 4.991838831358564e-05,
+        "d1_center": 6.715431986561627e-05,
+        "d1_energy": 0.00015236234185067588,
+        "d2_center": 8.47673123705677e-05,
+        "d2_energy": 0.00015736037130409386,
+        "target_center": 6.813000370932511e-05
+      }
+    },
+    "wide-ccw": {
+      "release": {
+        "spin": "ccw",
+        "mode": "on",
+        "dx": 0.5,
+        "dt": 0.05,
+        "length": 512,
+        "end": 1400,
+        "sample": 10,
+        "prep_residual": 5.177758041417758e-11,
+        "engine": "ParallelStep",
+        "threads": 3,
+        "bar": [
+          10.0,
+          -36.0
+        ],
+        "speed": 0.28,
+        "target": [
+          0.0,
+          0.0
+        ],
+        "partner": [
+          -256.0,
+          0.0
+        ]
+      },
+      "cores_intact": true,
+      "max_relative_H": 0.00017302195456714298,
+      "max_relative_N": 3.532729664357248e-13,
+      "max_high_k": 1.967448537469989e-14,
+      "two_islands": [],
+      "lower_threshold_two": [],
+      "upper_threshold_two": [],
+      "jointly_passing": [],
+      "qualified_at": null,
+      "at_1000": {
+        "lumps": {
+          "bar": {
+            "E": 85.94084493333881,
+            "tight": 0.9279579663353628,
+            "L": 11.838439317669476,
+            "alpha": 0.6132658171378855,
+            "x": 8.354114718734934,
+            "y": -0.4848166265595637,
+            "vortex_distance": 11.158883600697045
+          }
+        },
+        "scalar": 88.04312960147271,
+        "localized": 85.94084493333881,
+        "fraction_of_scalar": 0.9761221042726457,
+        "fraction_of_launch": 0.9637403552599011,
+        "separation": null
+      },
+      "final": {
+        "lumps": {
+          "bar": {
+            "E": 84.43687406343892,
+            "tight": 0.980602759824625,
+            "L": 10.302456848368688,
+            "alpha": 0.38006195270812304,
+            "x": -1.7752608233330704,
+            "y": -17.069184523694815,
+            "vortex_distance": 6.740973651413916
+          }
+        },
+        "scalar": 86.69766907775013,
+        "localized": 84.43687406343892,
+        "fraction_of_scalar": 0.9739232318658563,
+        "fraction_of_launch": 0.9468748308217584,
+        "separation": null
+      },
+      "launch_scalar": 89.17427236941045,
+      "signed_probes": [
+        {
+          "min": -0.9349432855632803,
+          "max": 0.9426518197778119,
+          "rising_crossings": 6,
+          "period": 6.57319394959909
+        }
+      ],
+      "max_difference_from_neon": {
+        "through": 1400,
+        "samples": 141,
+        "different_counts": 0,
+        "scalar_energy": 4.98595717886019e-05,
+        "d1_center": 6.263908197495704e-05,
+        "d1_energy": 7.979552260906075e-05,
+        "target_center": 6.653291470939531e-05
+      }
+    },
+    "fine-cw": {
+      "release": {
+        "spin": "cw",
+        "mode": "on",
+        "dx": 0.25,
+        "dt": 0.0125,
+        "length": 256,
+        "end": 1200,
+        "sample": 10,
+        "prep_residual": 5.0093789989854535e-11,
+        "engine": "ParallelStep",
+        "threads": 5,
+        "bar": [
+          10.0,
+          -36.0
+        ],
+        "speed": 0.28,
+        "target": [
+          0.0,
+          0.0
+        ],
+        "partner": [
+          -128.0,
+          0.0
+        ]
+      },
+      "cores_intact": true,
+      "max_relative_H": 1.1720013219029823e-05,
+      "max_relative_N": 1.1666223542761145e-12,
+      "max_high_k": 3.73062091756467e-20,
+      "two_islands": [
+        [
+          380,
+          1200
+        ]
+      ],
+      "lower_threshold_two": [
+        [
+          390,
+          1200
+        ]
+      ],
+      "upper_threshold_two": [
+        [
+          370,
+          1200
+        ]
+      ],
+      "jointly_passing": [
+        [
+          420,
+          1200
+        ]
+      ],
+      "qualified_at": 920,
+      "at_1000": {
+        "lumps": {
+          "far": {
+            "E": 44.86116550040238,
+            "tight": 0.9961058513077967,
+            "L": 0.019874748036967205,
+            "alpha": 0.019272055206406048,
+            "x": -79.54617394683282,
+            "y": 15.935001535590686,
+            "vortex_distance": 82.44342543951034
+          },
+          "near": {
+            "E": 40.86223822895114,
+            "tight": 0.9953623830637521,
+            "L": 0.325787113792242,
+            "alpha": 0.08027045865822739,
+            "x": -3.7273842992565562,
+            "y": -14.29836315449515,
+            "vortex_distance": 2.638011515617656
+          }
+        },
+        "scalar": 87.24828233969464,
+        "localized": 85.72340372935352,
+        "fraction_of_scalar": 0.9825225371841234,
+        "fraction_of_launch": 0.9611568011695759,
+        "separation": 81.62441549014086
+      },
+      "final": {
+        "lumps": {
+          "far": {
+            "E": 44.571831925463485,
+            "tight": 0.9962797372958013,
+            "L": 0.1063883266421417,
+            "alpha": 0.1138072779709712,
+            "x": -101.33300575892777,
+            "y": 14.48737340299806,
+            "vortex_distance": 101.95623167688743
+          },
+          "near": {
+            "E": 41.827571379401434,
+            "tight": 0.9963454646920455,
+            "L": 0.2182343624898473,
+            "alpha": 0.0924164720169028,
+            "x": -5.751206111915565,
+            "y": -11.951219101954067,
+            "vortex_distance": 2.7853346400621777
+          }
+        },
+        "scalar": 87.97161198001928,
+        "localized": 86.39940330486492,
+        "fraction_of_scalar": 0.9821282270522512,
+        "fraction_of_launch": 0.968736313430217,
+        "separation": 99.17096146253948
+      },
+      "launch_scalar": 89.18774088165603,
+      "signed_probes": [
+        {
+          "min": -0.9542624715082795,
+          "max": 0.9632169216455021,
+          "rising_crossings": 6,
+          "period": 6.44345889776132
+        },
+        {
+          "min": -0.9677697746845907,
+          "max": 0.9819870385754305,
+          "rising_crossings": 6,
+          "period": 6.528040763970739
+        }
+      ],
+      "resolved_daughters": {
+        "start": 420,
+        "end": 1200,
+        "max_near_distance": 3.4382025384536195,
+        "min_far_distance": 26.873283573844724,
+        "near_is_lighter_samples": 79,
+        "samples": 79
+      },
+      "max_difference_from_neon": {
+        "through": 1000,
+        "samples": 101,
+        "different_counts": 0,
+        "scalar_energy": 4.980786832220474e-05,
+        "d1_center": 7.060777133808417e-05,
+        "d1_energy": 0.00010938439270091749,
+        "d2_center": 6.152491378973025e-05,
+        "d2_energy": 8.431353579396728e-05,
+        "target_center": 6.839926931203213e-05
+      }
+    },
+    "fine-ccw": {
+      "release": {
+        "spin": "ccw",
+        "mode": "on",
+        "dx": 0.25,
+        "dt": 0.0125,
+        "length": 256,
+        "end": 1200,
+        "sample": 10,
+        "prep_residual": 5.009953677636474e-11,
+        "engine": "ParallelStep",
+        "threads": 5,
+        "bar": [
+          10.0,
+          -36.0
+        ],
+        "speed": 0.28,
+        "target": [
+          0.0,
+          0.0
+        ],
+        "partner": [
+          -128.0,
+          0.0
+        ]
+      },
+      "cores_intact": true,
+      "max_relative_H": 1.0876651893143574e-05,
+      "max_relative_N": 1.1468603844377867e-12,
+      "max_high_k": 3.7306698473454764e-20,
+      "two_islands": [],
+      "lower_threshold_two": [],
+      "upper_threshold_two": [],
+      "jointly_passing": [],
+      "qualified_at": null,
+      "at_1000": {
+        "lumps": {
+          "bar": {
+            "E": 82.24796638575202,
+            "tight": 0.981537460335479,
+            "L": 2.8821756308807043,
+            "alpha": 0.2771451663513064,
+            "x": 0.6972733001996687,
+            "y": -3.8902065049981616,
+            "vortex_distance": 8.28591259716142
+          }
+        },
+        "scalar": 85.52778145751907,
+        "localized": 82.24796638575202,
+        "fraction_of_scalar": 0.961652050177449,
+        "fraction_of_launch": 0.9221891436277942,
+        "separation": null
+      },
+      "final": {
+        "lumps": {
+          "bar": {
+            "E": 81.95060629261948,
+            "tight": 0.9575368728535478,
+            "L": 21.186751578808654,
+            "alpha": 0.5057987389325725,
+            "x": -9.391110211921443,
+            "y": -18.478232116841298,
+            "vortex_distance": 7.034582108108878
+          }
+        },
+        "scalar": 85.3101126230208,
+        "localized": 81.95060629261948,
+        "fraction_of_scalar": 0.9606200692144584,
+        "fraction_of_launch": 0.9188550520789668,
+        "separation": null
+      },
+      "launch_scalar": 89.18774088165607,
+      "signed_probes": [
+        {
+          "min": -0.9541850396506587,
+          "max": 0.9580595732482415,
+          "rising_crossings": 6,
+          "period": 6.562260117693972
+        }
+      ]
+    },
+    "off": {
+      "release": {
+        "spin": "cw",
+        "mode": "off",
+        "dx": 0.5,
+        "dt": 0.05,
+        "length": 256,
+        "end": 1400,
+        "sample": 10,
+        "prep_residual": 4.95252122189975e-11,
+        "engine": "ParallelStep",
+        "threads": 1,
+        "bar": [
+          10.0,
+          -36.0
+        ],
+        "speed": 0.28,
+        "target": [
+          0.0,
+          0.0
+        ],
+        "partner": [
+          -128.0,
+          0.0
+        ]
+      },
+      "cores_intact": true,
+      "max_relative_H": 2.1273104498398254e-05,
+      "max_relative_N": 1.87916349148054e-12,
+      "max_high_k": 3.995143822762031e-16,
+      "two_islands": [],
+      "lower_threshold_two": [],
+      "upper_threshold_two": [],
+      "jointly_passing": [],
+      "qualified_at": null,
+      "at_1000": {
+        "lumps": {
+          "bar": {
+            "E": 89.14624649760512,
+            "tight": 0.9514007443836684,
+            "L": -17.10462143727683,
+            "alpha": 0.504884436984825,
+            "x": 9.939984801101787,
+            "y": -13.340416039965376,
+            "vortex_distance": 9.813851802326159
+          }
+        },
+        "scalar": 89.17355215814013,
+        "localized": 89.14624649760512,
+        "fraction_of_scalar": 0.9996937919385943,
+        "fraction_of_launch": 0.9996857179648282,
+        "separation": null
+      },
+      "final": {
+        "lumps": {
+          "bar": {
+            "E": 89.14347947958544,
+            "tight": 0.9506384577914877,
+            "L": -17.071850834748588,
+            "alpha": 0.5020218358147005,
+            "x": 9.939816874019414,
+            "y": 98.12442782278208,
+            "vortex_distance": 115.48668506789025
+          }
+        },
+        "scalar": 89.17667384371148,
+        "localized": 89.14347947958544,
+        "fraction_of_scalar": 0.9996277685330109,
+        "fraction_of_launch": 0.9996546886337648,
+        "separation": null
+      },
+      "launch_scalar": 89.17427236941035,
+      "signed_probes": [
+        {
+          "min": -0.9316436621675042,
+          "max": 0.9322511834799132,
+          "rising_crossings": 6,
+          "period": 7.041472178338791
+        }
+      ],
+      "max_difference_from_neon": {
+        "through": 1400,
+        "samples": 141,
+        "different_counts": 0,
+        "scalar_energy": 4.9885639072044796e-05,
+        "d1_center": 6.967823279299547e-05,
+        "d1_energy": 0.00013300850855557655,
+        "target_center": 6.81802151778672e-05
+      }
+    },
+    "erased": {
+      "release": {
+        "spin": "cw",
+        "mode": "erased",
+        "dx": 0.5,
+        "dt": 0.05,
+        "length": 256,
+        "end": 1400,
+        "sample": 10,
+        "prep_residual": 4.95252122189975e-11,
+        "engine": "ParallelStep",
+        "threads": 1,
+        "bar": [
+          10.0,
+          -36.0
+        ],
+        "speed": 0.28,
+        "target": [
+          0.0,
+          0.0
+        ],
+        "partner": [
+          -128.0,
+          0.0
+        ]
+      },
+      "cores_intact": true,
+      "max_relative_H": 0.00021619294205232897,
+      "max_relative_N": 3.930189507173054e-14,
+      "max_high_k": 1.1659894561894168e-05,
+      "two_islands": [],
+      "lower_threshold_two": [],
+      "upper_threshold_two": [],
+      "jointly_passing": [],
+      "qualified_at": null,
+      "at_1000": {
+        "lumps": {
+          "bar": {
+            "E": 84.60414661146828,
+            "tight": 0.9853072037954872,
+            "L": 0.14450330609750028,
+            "alpha": 0.11249064238783449,
+            "x": 10.473649063890775,
+            "y": 108.4520954242414,
+            "vortex_distance": null
+          }
+        },
+        "scalar": 85.3007426900452,
+        "localized": 84.60414661146828,
+        "fraction_of_scalar": 0.991833645797105,
+        "fraction_of_launch": 0.9487506246307229,
+        "separation": null
+      },
+      "final": {
+        "lumps": {
+          "bar": {
+            "E": 84.9335865180623,
+            "tight": 0.9866518915518104,
+            "L": -0.08936038229197804,
+            "alpha": 0.034960924913156506,
+            "x": 10.777584196234073,
+            "y": -91.9049108577922,
+            "vortex_distance": null
+          }
+        },
+        "scalar": 85.70792652319521,
+        "localized": 84.9335865180623,
+        "fraction_of_scalar": 0.9909653629886455,
+        "fraction_of_launch": 0.9524449626706151,
+        "separation": null
+      },
+      "launch_scalar": 89.17427236941035,
+      "signed_probes": [
+        {
+          "min": -0.9513242631066449,
+          "max": 0.9741087242895943,
+          "rising_crossings": 6,
+          "period": 6.515956184060315
+        }
+      ],
+      "max_difference_from_neon": {
+        "through": 1400,
+        "samples": 141,
+        "different_counts": 0,
+        "scalar_energy": 4.980687863564981e-05,
+        "d1_center": 6.694580704059154e-05,
+        "d1_energy": 9.473480680810553e-05
+      }
+    }
+  },
+  "originating_sweep": {
+    "F_v24_b10_CW": {
+      "first_two": null,
+      "first_above_085": null,
+      "peak_alpha": 0.8235,
+      "peak_alpha_at": 400,
+      "largest_pre_alpha": 0.8235,
+      "largest_pre_L20": 35.1593
+    },
+    "F_v28_b10_CCW": {
+      "first_two": null,
+      "first_above_085": null,
+      "peak_alpha": 0.7839,
+      "peak_alpha_at": 360,
+      "largest_pre_alpha": 0.7839,
+      "largest_pre_L20": 41.7529
+    },
+    "F_v28_b10_CW": {
+      "first_two": 380,
+      "first_above_085": 410,
+      "peak_alpha": 0.9394,
+      "peak_alpha_at": 660,
+      "largest_pre_alpha": 0.8274,
+      "largest_pre_L20": 37.1284
+    },
+    "F_v28_b10_erased": {
+      "first_two": null,
+      "first_above_085": null,
+      "peak_alpha": 0.5254,
+      "peak_alpha_at": 20,
+      "largest_pre_alpha": 0.5254,
+      "largest_pre_L20": 0.8386
+    },
+    "F_v28_b10_off": {
+      "first_two": null,
+      "first_above_085": null,
+      "peak_alpha": 0.5048,
+      "peak_alpha_at": 600,
+      "largest_pre_alpha": 0.5048,
+      "largest_pre_L20": -17.0393
+    },
+    "F_v28_b12_CW": {
+      "first_two": 490,
+      "first_above_085": 580,
+      "peak_alpha": 0.8819,
+      "peak_alpha_at": 750,
+      "largest_pre_alpha": 0.8232,
+      "largest_pre_L20": 52.2865
+    },
+    "F_v28_b14_CW": {
+      "first_two": null,
+      "first_above_085": null,
+      "peak_alpha": 0.6487,
+      "peak_alpha_at": 340,
+      "largest_pre_alpha": 0.6487,
+      "largest_pre_L20": 28.7505
+    },
+    "F_v28_b6_CW": {
+      "first_two": null,
+      "first_above_085": null,
+      "peak_alpha": 0.6391,
+      "peak_alpha_at": 360,
+      "largest_pre_alpha": 0.6391,
+      "largest_pre_L20": 14.4128
+    },
+    "F_v28_b8_CW": {
+      "first_two": 420,
+      "first_above_085": 500,
+      "peak_alpha": 0.8973,
+      "peak_alpha_at": 950,
+      "largest_pre_alpha": 0.8379,
+      "largest_pre_L20": 22.7189
+    },
+    "F_v32_b10_CCW": {
+      "first_two": null,
+      "first_above_085": null,
+      "peak_alpha": 0.803,
+      "peak_alpha_at": 370,
+      "largest_pre_alpha": 0.803,
+      "largest_pre_L20": 59.3011
+    },
+    "F_v32_b10_CW": {
+      "first_two": 360,
+      "first_above_085": 420,
+      "peak_alpha": 0.8902,
+      "peak_alpha_at": 490,
+      "largest_pre_alpha": 0.8407,
+      "largest_pre_L20": 44.8737
+    },
+    "F_v32_b12_CW": {
+      "first_two": 390,
+      "first_above_085": 450,
+      "peak_alpha": 0.9021,
+      "peak_alpha_at": 530,
+      "largest_pre_alpha": 0.8333,
+      "largest_pre_L20": 56.0602
+    }
+  }
+}

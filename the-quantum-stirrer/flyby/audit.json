@@ -1,0 +1,574 @@
+{
+  "cases": {
+    "v05-right": {
+      "verdict": "orbital capture over the observed interval",
+      "entry": 370,
+      "exit": null,
+      "restricted_at": null,
+      "dwell": 1030,
+      "closest": 2.072610163050049,
+      "closest_at": 1008,
+      "window_end": 1400,
+      "max_inside": 14.439960943442088,
+      "signed_turns": 1.8646563514554115,
+      "turn_interval": [
+        372,
+        1400
+      ],
+      "aperture_floor": 0.9462720667918791,
+      "confirm_fraction": 0.9543509272467903,
+      "separation_at_end": 8.875502233693673,
+      "final_time": 1400,
+      "raw_pair_all": true,
+      "subcell_pair_all": true,
+      "max_relative_energy": 0.00022964426605631694,
+      "max_relative_norm": 6.3513638792755955e-12,
+      "max_high_k": 1.729609140834876e-15,
+      "off": {
+        "departs_at": 688,
+        "closest": 8.088284183683419,
+        "closest_at": 454
+      }
+    },
+    "v05-left": {
+      "verdict": "orbital capture over the observed interval",
+      "entry": 390,
+      "exit": null,
+      "restricted_at": null,
+      "dwell": 1010,
+      "closest": 0.21411698881197166,
+      "closest_at": 1342,
+      "window_end": 1400,
+      "max_inside": 9.776934383060851,
+      "signed_turns": -1.2891745526235323,
+      "turn_interval": [
+        390,
+        794
+      ],
+      "aperture_floor": 0.9489078708915378,
+      "confirm_fraction": 0.884450784593438,
+      "separation_at_end": 3.779084563026197,
+      "final_time": 1400,
+      "raw_pair_all": true,
+      "subcell_pair_all": true,
+      "max_relative_energy": 0.00023992421670082642,
+      "max_relative_norm": 6.342371072776132e-12,
+      "max_high_k": 4.144570899042559e-16,
+      "off": {
+        "departs_at": 696,
+        "closest": 7.609308218521009,
+        "closest_at": 444
+      }
+    },
+    "v11-right": {
+      "verdict": "orbital capture over the observed interval",
+      "entry": 246,
+      "exit": null,
+      "restricted_at": null,
+      "dwell": 1154,
+      "closest": 3.245568827691482,
+      "closest_at": 300,
+      "window_end": 1400,
+      "max_inside": 13.512719438261115,
+      "signed_turns": 2.283925099050018,
+      "turn_interval": [
+        246,
+        1400
+      ],
+      "aperture_floor": 0.9339888809896323,
+      "confirm_fraction": 1.0,
+      "separation_at_end": 7.891395525074533,
+      "final_time": 1400,
+      "raw_pair_all": true,
+      "subcell_pair_all": true,
+      "max_relative_energy": 0.00020928674285913829,
+      "max_relative_norm": 6.332045998647118e-12,
+      "max_high_k": 1.3361914564401698e-15,
+      "off": {
+        "departs_at": 388,
+        "closest": 8.730050629636779,
+        "closest_at": 256
+      }
+    },
+    "v11-left": {
+      "verdict": "orbital capture over the observed interval",
+      "entry": 280,
+      "exit": null,
+      "restricted_at": null,
+      "dwell": 1120,
+      "closest": 0.30953715134177306,
+      "closest_at": 1366,
+      "window_end": 1400,
+      "max_inside": 9.913137341676176,
+      "signed_turns": -1.905407532138038,
+      "turn_interval": [
+        280,
+        842
+      ],
+      "aperture_floor": 0.9396169855841814,
+      "confirm_fraction": 0.8473609129814551,
+      "separation_at_end": 0.9530099841514039,
+      "final_time": 1400,
+      "raw_pair_all": true,
+      "subcell_pair_all": true,
+      "max_relative_energy": 0.00023689573954155385,
+      "max_relative_norm": 6.2981841963960505e-12,
+      "max_high_k": 2.4966630712633744e-16,
+      "off": {
+        "departs_at": 392,
+        "closest": 7.047677930690972,
+        "closest_at": 258
+      }
+    },
+    "v20-right": {
+      "verdict": "flythrough",
+      "entry": 176,
+      "exit": 318,
+      "restricted_at": 920,
+      "dwell": 140,
+      "closest": 4.858448258448694,
+      "closest_at": 208,
+      "window_end": 316,
+      "max_inside": 14.929853576309926,
+      "signed_turns": 0.366907968439997,
+      "turn_interval": [
+        176,
+        316
+      ],
+      "aperture_floor": 0.9551103170625242,
+      "confirm_fraction": 0.8490566037735849,
+      "separation_at_end": 57.09207756405305,
+      "final_time": 1400,
+      "raw_pair_all": true,
+      "subcell_pair_all": true,
+      "max_relative_energy": 0.00024905529914021063,
+      "max_relative_norm": 6.31361629643834e-12,
+      "max_high_k": 2.003918331732078e-15,
+      "off": {
+        "departs_at": 236,
+        "closest": 8.325083827842773,
+        "closest_at": 156
+      }
+    },
+    "v20-left": {
+      "verdict": "flythrough",
+      "entry": 198,
+      "exit": 340,
+      "restricted_at": null,
+      "dwell": 140,
+      "closest": 2.616186001318684,
+      "closest_at": 236,
+      "window_end": 338,
+      "max_inside": 14.645990619247872,
+      "signed_turns": -0.6128204123801759,
+      "turn_interval": [
+        198,
+        338
+      ],
+      "aperture_floor": 0.9593694239517354,
+      "confirm_fraction": 0.7,
+      "separation_at_end": 65.30654959320141,
+      "final_time": 1400,
+      "raw_pair_all": true,
+      "subcell_pair_all": true,
+      "max_relative_energy": 0.00021108463706132063,
+      "max_relative_norm": 6.3011817985625385e-12,
+      "max_high_k": 8.977434635116923e-16,
+      "off": {
+        "departs_at": 240,
+        "closest": 7.427369198133712,
+        "closest_at": 158
+      }
+    }
+  },
+  "refinements": {
+    "fine": {
+      "verdict": "orbital capture over the observed interval",
+      "entry": 246,
+      "exit": null,
+      "restricted_at": null,
+      "dwell": 1154,
+      "closest": 3.238250692513879,
+      "closest_at": 300,
+      "window_end": 1400,
+      "max_inside": 13.504585513658604,
+      "signed_turns": 2.285936836892034,
+      "turn_interval": [
+        246,
+        1400
+      ],
+      "aperture_floor": 0.9330047747598538,
+      "confirm_fraction": 1.0,
+      "separation_at_end": 7.938274512687325,
+      "final_time": 1400,
+      "raw_pair_all": true,
+      "subcell_pair_all": true,
+      "max_relative_energy": 1.2986343689513902e-05,
+      "max_relative_norm": 1.862088261361805e-11,
+      "max_high_k": 2.0940945150571443e-19,
+      "off": {
+        "departs_at": 388,
+        "closest": 8.728647948085223,
+        "closest_at": 256
+      },
+      "coarse_difference": {
+        "through": 1400,
+        "max_bar_shift": 0.2412557552600517,
+        "max_core_shift": 0.044251961708337596,
+        "max_total_energy_shift": 0.02289036641751352
+      }
+    },
+    "wide": {
+      "verdict": "orbital capture over the observed interval",
+      "entry": 256,
+      "exit": null,
+      "restricted_at": null,
+      "dwell": 1144,
+      "closest": 3.1439307595167243,
+      "closest_at": 312,
+      "window_end": 1400,
+      "max_inside": 13.175515036001558,
+      "signed_turns": 2.270340955660213,
+      "turn_interval": [
+        256,
+        1400
+      ],
+      "aperture_floor": 0.9435464122469643,
+      "confirm_fraction": 1.0,
+      "separation_at_end": 6.718682537146461,
+      "final_time": 1400,
+      "raw_pair_all": true,
+      "subcell_pair_all": true,
+      "max_relative_energy": 0.00020270466791183495,
+      "max_relative_norm": 6.010636433018135e-12,
+      "max_high_k": 1.4733290055763303e-15,
+      "off": {
+        "departs_at": 404,
+        "closest": 8.988642270106102,
+        "closest_at": 270
+      },
+      "coarse_difference": {
+        "through": 1400,
+        "max_bar_shift": 7.30576531025813,
+        "max_core_shift": 7.697747120635165,
+        "max_total_energy_shift": 1.5955060325724446
+      }
+    }
+  },
+  "portable": {
+    "through": 20,
+    "max_bar_shift": 1.432144669219779e-14,
+    "max_core_shift": 4.684196063592909e-13,
+    "max_total_energy_shift": 3.623767952376511e-12
+  },
+  "half_dt": {
+    "through": 400,
+    "max_bar_shift": 0.007654596744319015,
+    "max_core_shift": 0.0011319942089876973,
+    "max_total_energy_shift": 0.014577179260029993
+  },
+  "film_track_exact": true,
+  "brightness_centers": {
+    "0.25": {
+      "turns": 2.281831864842885,
+      "r_min": 3.2212864756079584,
+      "r_max": 13.244208059669631
+    },
+    "0.45": {
+      "turns": 2.2833129278489865,
+      "r_min": 3.223104017799557,
+      "r_max": 13.16565118709181
+    },
+    "0.65": {
+      "turns": 2.2853204895279973,
+      "r_min": 3.18789293593838,
+      "r_max": 13.033227138545682
+    },
+    "brightest_quarter_of_sampled_pixels": {
+      "turns": 2.2794343752181256,
+      "r_min": 3.242493425819763,
+      "r_max": 13.366396428863776
+    }
+  },
+  "controls": {
+    "v05-right": {
+      "max_relative_energy": 0.00020994787887862465,
+      "max_relative_norm": 6.352252057695296e-12,
+      "raw_pair_all": true,
+      "release_velocities": {
+        "x": -3.6306173920147015e-07,
+        "y": 0.04988660127024849,
+        "vx": -0.006197320813872855,
+        "vy": -0.023585628734683835
+      }
+    },
+    "v05-left": {
+      "max_relative_energy": 0.00020993346425568493,
+      "max_relative_norm": 6.366907001620348e-12,
+      "raw_pair_all": true,
+      "release_velocities": {
+        "x": -3.6306173927316456e-07,
+        "y": 0.04988660127024849,
+        "vx": -0.00624409433674273,
+        "vy": -0.023657772641584085
+      }
+    },
+    "v11-right": {
+      "max_relative_energy": 0.0001704502945913955,
+      "max_relative_norm": 6.356470905188871e-12,
+      "raw_pair_all": true,
+      "release_velocities": {
+        "x": 4.233436681528356e-08,
+        "y": 0.10970730165407681,
+        "vx": -0.006204484481073621,
+        "vy": -0.023487771897157058
+      }
+    },
+    "v11-left": {
+      "max_relative_energy": 0.00017044247812547653,
+      "max_relative_norm": 6.359468507355359e-12,
+      "raw_pair_all": true,
+      "release_velocities": {
+        "x": 4.233436674358915e-08,
+        "y": 0.10970730165407681,
+        "vx": -0.006234213891603226,
+        "vy": -0.023631664530989627
+      }
+    },
+    "v20-right": {
+      "max_relative_energy": 5.991695859353108e-05,
+      "max_relative_norm": 6.366684957015423e-12,
+      "raw_pair_all": true,
+      "release_velocities": {
+        "x": 8.593342548358464e-07,
+        "y": 0.19924850474648131,
+        "vx": -0.006347258650172291,
+        "vy": -0.023314448157299
+      }
+    },
+    "v20-left": {
+      "max_relative_energy": 5.991488000911538e-05,
+      "max_relative_norm": 6.353251258417458e-12,
+      "raw_pair_all": true,
+      "release_velocities": {
+        "x": 8.593342548358464e-07,
+        "y": 0.19924850474648131,
+        "vx": -0.006313907360781531,
+        "vy": -0.023514948451978684
+      }
+    }
+  },
+  "phase_erased": {
+    "max_raw_cores": 0,
+    "final_bar": [
+      13.341189385112223,
+      73.39486748607146
+    ],
+    "max_relative_energy": 0.0002576042053086258,
+    "max_relative_norm": 6.7372774026353e-12
+  },
+  "primary_positions": {
+    "coupled": {
+      "0": {
+        "bar": [
+          7.976499334189264,
+          -35.999907899339625
+        ],
+        "vortex": [
+          -0.0015233186458445402,
+          0.1697115864761881
+        ],
+        "distance": 37.039036423722706
+      },
+      "246": {
+        "bar": [
+          7.057119285979996,
+          -12.537993014481339
+        ],
+        "vortex": [
+          0.14472660036098262,
+          -5.329331867479093
+        ],
+        "distance": 9.987290331841715
+      },
+      "300": {
+        "bar": [
+          2.872169904126953,
+          -5.407305782714799
+        ],
+        "vortex": [
+          0.2468075192699999,
+          -7.315495858011511
+        ],
+        "distance": 3.245568827691482
+      },
+      "388": {
+        "bar": [
+          -4.983906561086348,
+          0.05775240203633777
+        ],
+        "vortex": [
+          -1.0282715199573005,
+          -11.441357624685645
+        ],
+        "distance": 12.160451471276303
+      },
+      "600": {
+        "bar": [
+          -8.02894332516533,
+          -20.76639486135709
+        ],
+        "vortex": [
+          -3.992787397535956,
+          -18.944995614919357
+        ],
+        "distance": 4.42809777297901
+      },
+      "850": {
+        "bar": [
+          5.459764812649497,
+          -25.216775489826908
+        ],
+        "vortex": [
+          -0.6143048847262591,
+          -24.332848005592787
+        ],
+        "distance": 6.1380494040014755
+      },
+      "1400": {
+        "bar": [
+          3.14848399245501,
+          -34.56542916469634
+        ],
+        "vortex": [
+          -1.2630595985149355,
+          -41.108548182270326
+        ],
+        "distance": 7.8913955250745325
+      }
+    },
+    "off": {
+      "0": {
+        "bar": [
+          7.976499334189264,
+          -35.999907899339625
+        ],
+        "vortex": [
+          -0.0015233186458445402,
+          0.1697115864761881
+        ],
+        "distance": 37.039036423722706
+      },
+      "246": {
+        "bar": [
+          7.976855079577471,
+          -9.001152657771481
+        ],
+        "vortex": [
+          -0.7461180339001601,
+          -7.40780511877462
+        ],
+        "distance": 8.867300396314597
+      },
+      "300": {
+        "bar": [
+          7.976833328908066,
+          -3.0693522164486096
+        ],
+        "vortex": [
+          -0.6382835731567837,
+          -9.114225654874533
+        ],
+        "distance": 10.52429257113421
+      },
+      "388": {
+        "bar": [
+          7.976434725482415,
+          6.588861748182489
+        ],
+        "vortex": [
+          -0.7216810895805068,
+          -11.509342965775327
+        ],
+        "distance": 20.079896229825806
+      },
+      "600": {
+        "bar": [
+          7.977107460397042,
+          29.856601226387948
+        ],
+        "vortex": [
+          -0.29910784573380056,
+          -17.327636538859352
+        ],
+        "distance": 47.9045721542404
+      },
+      "850": {
+        "bar": [
+          7.977208494047176,
+          57.29949862078382
+        ],
+        "vortex": [
+          -0.8513731690972577,
+          -25.107606135250613
+        ],
+        "distance": 82.8786749921525
+      },
+      "1400": {
+        "bar": [
+          7.978682429324181,
+          117.66287428354732
+        ],
+        "vortex": [
+          -0.9088541205284315,
+          -41.19857133145719
+        ],
+        "distance": 159.10985893028126
+      }
+    },
+    "phase_erased": {
+      "0": {
+        "bar": [
+          7.976499334189264,
+          -35.999907899339625
+        ]
+      },
+      "246": {
+        "bar": [
+          6.654844036887888,
+          -13.826124548934077
+        ]
+      },
+      "300": {
+        "bar": [
+          6.922212521569228,
+          -9.298493955134914
+        ]
+      },
+      "388": {
+        "bar": [
+          8.273076383486657,
+          -2.5231207012089354
+        ]
+      },
+      "600": {
+        "bar": [
+          9.488173876232775,
+          14.20715147852294
+        ]
+      },
+      "850": {
+        "bar": [
+          10.147585409584224,
+          30.08914540529121
+        ]
+      },
+      "1400": {
+        "bar": [
+          13.341189385112223,
+          73.39486748607146
+        ]
+      }
+    }
+  }
+}

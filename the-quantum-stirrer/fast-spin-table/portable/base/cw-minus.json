@@ -1,0 +1,33 @@
+{
+  "archive_sha256": "4047db95c766cdf57199b5b58b9c85fbf8d205a782c875e8b35b7ff3c469c0bc",
+  "archived_wave_error": null,
+  "density_error": 0.0,
+  "density_sha256": "a1b7b257b7464eccbf611889271f2fcd0a97ed353e2dbbd4d06155faca1a55ae",
+  "dx": 0.5,
+  "L": 128.0,
+  "speed": 0.2,
+  "P_x_over_E": 3.7664887683956437e-07,
+  "P_y_over_E": 0.1991312344056936,
+  "core_overlap": 2.0016185766790655e-07,
+  "impact": 8.0,
+  "near_charge": -1,
+  "far_x": 48.0,
+  "ground_residual": 6.862631613696081e-11,
+  "initial_raw": [
+    [
+      -1,
+      0.0,
+      0.0
+    ],
+    [
+      1,
+      48.0,
+      0.0
+    ]
+  ],
+  "engine": "Reference",
+  "dt": 0.05,
+  "J0": -17.732238166143205,
+  "fluidJ0": -22.472808192721175,
+  "E28": 87.37757239863483
+}

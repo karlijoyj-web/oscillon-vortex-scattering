@@ -1,0 +1,322 @@
+{
+  "fine-v11-right": {
+    "mesh": "fine",
+    "L": 128.0,
+    "dx": 0.25,
+    "offset": 8.0,
+    "speed": 0.11,
+    "y0": -36.0,
+    "scalar_energy": 86.14527401492538,
+    "px_over_E": 2.525458655806948e-07,
+    "py_over_E": 0.10991322505974714,
+    "core_overlap": 1.9678546076478758e-07,
+    "midpoint_density": 0.9966311386943546,
+    "initial_distance": 37.04414798588301,
+    "core_positions": [
+      [
+        -1,
+        -48.0,
+        0.25
+      ],
+      [
+        1,
+        0.0,
+        0.25
+      ]
+    ],
+    "verified": [
+      [
+        -1,
+        -48.0,
+        0.25
+      ],
+      [
+        1,
+        0.0,
+        0.25
+      ]
+    ],
+    "preparation_residual": 5.914236087629574e-11,
+    "archive_sha256": "a240cdb3a8cc74c0ec73b0da8010b4702bae15aad82b15ea6f83cf6971605a62"
+  },
+  "wide-v11-right": {
+    "mesh": "wide",
+    "L": 256.0,
+    "dx": 0.5,
+    "offset": 8.0,
+    "speed": 0.11,
+    "y0": -36.0,
+    "scalar_energy": 86.14222962548219,
+    "px_over_E": 8.271600248123928e-07,
+    "py_over_E": 0.10964217597035526,
+    "core_overlap": 1.9207950180912364e-07,
+    "midpoint_density": 0.9635492776470553,
+    "initial_distance": 37.04414798588301,
+    "core_positions": [
+      [
+        -1,
+        -48.0,
+        0.0
+      ],
+      [
+        1,
+        0.0,
+        0.0
+      ]
+    ],
+    "verified": [
+      [
+        -1,
+        -48.0,
+        0.0
+      ],
+      [
+        1,
+        0.0,
+        0.0
+      ]
+    ],
+    "preparation_residual": 6.912527517212831e-11,
+    "archive_sha256": "133a2df40431c4a95f16622e4007f735d5b9ed544d143ab0797a2ac7698fac90"
+  },
+  "v05-left": {
+    "mesh": "base",
+    "L": 128.0,
+    "dx": 0.5,
+    "offset": -8.0,
+    "speed": 0.05,
+    "y0": -36.0,
+    "scalar_energy": 85.72849191032317,
+    "px_over_E": 5.440965576336981e-07,
+    "py_over_E": 0.04985524136738317,
+    "core_overlap": 2.677279000039796e-07,
+    "midpoint_density": 0.9731523302092407,
+    "initial_distance": 37.04414798588301,
+    "core_positions": [
+      [
+        -1,
+        -48.0,
+        0.0
+      ],
+      [
+        1,
+        0.0,
+        0.0
+      ]
+    ],
+    "verified": [
+      [
+        -1,
+        -48.0,
+        0.0
+      ],
+      [
+        1,
+        0.0,
+        0.0
+      ]
+    ],
+    "preparation_residual": 4.414404291327306e-11,
+    "archive_sha256": "bd3a3c39487637e794b246df3db885bca12895717b62e0c9de8def844e1597da"
+  },
+  "v05-right": {
+    "mesh": "base",
+    "L": 128.0,
+    "dx": 0.5,
+    "offset": 8.0,
+    "speed": 0.05,
+    "y0": -36.0,
+    "scalar_energy": 85.72849191032317,
+    "px_over_E": 5.440965576349931e-07,
+    "py_over_E": 0.04985524136738317,
+    "core_overlap": 1.7706294636182036e-07,
+    "midpoint_density": 0.9957359610996371,
+    "initial_distance": 37.04414798588301,
+    "core_positions": [
+      [
+        -1,
+        -48.0,
+        0.0
+      ],
+      [
+        1,
+        0.0,
+        0.0
+      ]
+    ],
+    "verified": [
+      [
+        -1,
+        -48.0,
+        0.0
+      ],
+      [
+        1,
+        0.0,
+        0.0
+      ]
+    ],
+    "preparation_residual": 4.414434635435609e-11,
+    "archive_sha256": "bd3a3c39487637e794b246df3db885bca12895717b62e0c9de8def844e1597da"
+  },
+  "v11-left": {
+    "mesh": "base",
+    "L": 128.0,
+    "dx": 0.5,
+    "offset": -8.0,
+    "speed": 0.11,
+    "y0": -36.0,
+    "scalar_energy": 86.1422296254822,
+    "px_over_E": 8.271600248136815e-07,
+    "py_over_E": 0.1096421759703552,
+    "core_overlap": 2.60118518568436e-07,
+    "midpoint_density": 0.9728223231248659,
+    "initial_distance": 37.04414798588301,
+    "core_positions": [
+      [
+        -1,
+        -48.0,
+        0.0
+      ],
+      [
+        1,
+        0.0,
+        0.0
+      ]
+    ],
+    "verified": [
+      [
+        -1,
+        -48.0,
+        0.0
+      ],
+      [
+        1,
+        0.0,
+        0.0
+      ]
+    ],
+    "preparation_residual": 5.900259203743194e-11,
+    "archive_sha256": "bd3a3c39487637e794b246df3db885bca12895717b62e0c9de8def844e1597da"
+  },
+  "v11-right": {
+    "mesh": "base",
+    "L": 128.0,
+    "dx": 0.5,
+    "offset": 8.0,
+    "speed": 0.11,
+    "y0": -36.0,
+    "scalar_energy": 86.1422296254822,
+    "px_over_E": 8.271600248123927e-07,
+    "py_over_E": 0.1096421759703552,
+    "core_overlap": 1.920795018091237e-07,
+    "midpoint_density": 0.9957243522179745,
+    "initial_distance": 37.04414798588301,
+    "core_positions": [
+      [
+        -1,
+        -48.0,
+        0.0
+      ],
+      [
+        1,
+        0.0,
+        0.0
+      ]
+    ],
+    "verified": [
+      [
+        -1,
+        -48.0,
+        0.0
+      ],
+      [
+        1,
+        0.0,
+        0.0
+      ]
+    ],
+    "preparation_residual": 5.900128879931556e-11,
+    "archive_sha256": "bd3a3c39487637e794b246df3db885bca12895717b62e0c9de8def844e1597da"
+  },
+  "v20-left": {
+    "mesh": "base",
+    "L": 128.0,
+    "dx": 0.5,
+    "offset": -8.0,
+    "speed": 0.2,
+    "y0": -36.0,
+    "scalar_energy": 87.37995637606207,
+    "px_over_E": 3.766488768395642e-07,
+    "py_over_E": 0.1991312344056936,
+    "core_overlap": 2.6000489254385906e-07,
+    "midpoint_density": 0.9731654611654655,
+    "initial_distance": 37.04414798588301,
+    "core_positions": [
+      [
+        -1,
+        -48.0,
+        0.0
+      ],
+      [
+        1,
+        0.0,
+        0.0
+      ]
+    ],
+    "verified": [
+      [
+        -1,
+        -48.0,
+        0.0
+      ],
+      [
+        1,
+        0.0,
+        0.0
+      ]
+    ],
+    "preparation_residual": 6.862509855081605e-11,
+    "archive_sha256": "bd3a3c39487637e794b246df3db885bca12895717b62e0c9de8def844e1597da"
+  },
+  "v20-right": {
+    "mesh": "base",
+    "L": 128.0,
+    "dx": 0.5,
+    "offset": 8.0,
+    "speed": 0.2,
+    "y0": -36.0,
+    "scalar_energy": 87.37995637606207,
+    "px_over_E": 3.766488768395642e-07,
+    "py_over_E": 0.19913123440569364,
+    "core_overlap": 2.0016185766790655e-07,
+    "midpoint_density": 0.9963129726250989,
+    "initial_distance": 37.04414798588301,
+    "core_positions": [
+      [
+        -1,
+        -48.0,
+        0.0
+      ],
+      [
+        1,
+        0.0,
+        0.0
+      ]
+    ],
+    "verified": [
+      [
+        -1,
+        -48.0,
+        0.0
+      ],
+      [
+        1,
+        0.0,
+        0.0
+      ]
+    ],
+    "preparation_residual": 6.862631613696081e-11,
+    "archive_sha256": "bd3a3c39487637e794b246df3db885bca12895717b62e0c9de8def844e1597da"
+  }
+}

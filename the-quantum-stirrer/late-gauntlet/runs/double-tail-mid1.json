@@ -1,0 +1,43 @@
+{
+  "case": "mid1",
+  "length": 256,
+  "dx": 0.25,
+  "dt": 0.0125,
+  "end": 2400,
+  "sample": 5,
+  "engine": "MetalStep then ParallelStep at 1400",
+  "bars": [
+    [
+      12.0,
+      -60.0,
+      0.28,
+      "cw"
+    ]
+  ],
+  "mode": "on",
+  "cores": [
+    [
+      1,
+      0.0,
+      -24.0
+    ],
+    [
+      -1,
+      -128.0,
+      -24.0
+    ],
+    [
+      -1,
+      -15.0,
+      26.0
+    ],
+    [
+      1,
+      113.0,
+      26.0
+    ]
+  ],
+  "radius": 28.8,
+  "preparation_residual": 5.0104098353717565e-11,
+  "cpu_after": 1400
+}

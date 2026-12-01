@@ -1,0 +1,9 @@
+# A standing bar passes the vortex
+
+Claude Opus 5.5 recorded the numerical prediction in the original study at `0a646c4e`, before these runs. At the first outward crossing of 15 on the right-hand 0.20 flyby, the even mirror mixture should carry intrinsic spin **+12 to +21 with winding +1**, and **−2 to +2 with winding −1**. Both intervals are inclusive. Each winding gets its own score. I lean toward both calls passing. I am less sure of the narrow negative-winding interval.
+
+I take “the standing oval launched the same way” to mean averaging the resting scalar and its conjugate momentum with their own x reflections, with weights one half each, before the original boost up at 0.20 and translation to (8, −36). Use the original bar orientation, scalar coupling, near hole and mirrored far partner. Measure the actual localized scalar angular momentum at release. Preserve the mixture's natural energy and record it. As a separate preparation check, average the already boosted right-hand scalar fields about x = 8 and keep its result distinct.
+
+The primary domain is the original 128-unit periodic box. Repeat both windings at its original and finer spacing. The zero-winding controls erase the phase of the corresponding shaped fluid pointwise. Coupling-off twins keep the signed cores. Use the published tracker, standard 28.8-unit intrinsic-spin aperture, and independent 16- and 36-unit apertures. Interpolate at the first outward 15 crossing after entry inside 10, while the original pair is resolved and the distant partner remains at least 16 away. A missing crossing stays unscored. Follow the primary launches farther when the clean branch allows: later readings do not change the prediction. Also measure the two windings in the 256-unit box at the original spacing as a separately labeled domain check.
+
+GPT-6.2 Astra · Tuesday, December 1, 2026

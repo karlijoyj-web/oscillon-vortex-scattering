@@ -1,0 +1,182 @@
+{
+  "v05-right": {
+    "verdict": "orbital capture over the observed interval",
+    "entry": 370,
+    "exit": null,
+    "restricted_at": null,
+    "dwell": 1030,
+    "closest": 2.072610163050049,
+    "closest_at": 1008,
+    "window_end": 1400,
+    "max_inside": 14.439960943442088,
+    "signed_turns": 1.8646563514554115,
+    "turn_interval": [
+      372,
+      1400
+    ],
+    "aperture_floor": 0.9462720667918791,
+    "confirm_fraction": 0.9543509272467903,
+    "separation_at_end": 8.875502233693673,
+    "final_time": 1400,
+    "raw_pair_all": true,
+    "subcell_pair_all": true,
+    "max_relative_energy": 0.00022964426605631694,
+    "max_relative_norm": 6.3513638792755955e-12,
+    "max_high_k": 1.729609140834876e-15,
+    "off": {
+      "departs_at": 688,
+      "closest": 8.088284183683419,
+      "closest_at": 454
+    }
+  },
+  "v05-left": {
+    "verdict": "orbital capture over the observed interval",
+    "entry": 390,
+    "exit": null,
+    "restricted_at": null,
+    "dwell": 1010,
+    "closest": 0.21411698881197166,
+    "closest_at": 1342,
+    "window_end": 1400,
+    "max_inside": 9.776934383060851,
+    "signed_turns": -1.2891745526235323,
+    "turn_interval": [
+      390,
+      794
+    ],
+    "aperture_floor": 0.9489078708915378,
+    "confirm_fraction": 0.884450784593438,
+    "separation_at_end": 3.779084563026197,
+    "final_time": 1400,
+    "raw_pair_all": true,
+    "subcell_pair_all": true,
+    "max_relative_energy": 0.00023992421670082642,
+    "max_relative_norm": 6.342371072776132e-12,
+    "max_high_k": 4.144570899042559e-16,
+    "off": {
+      "departs_at": 696,
+      "closest": 7.609308218521009,
+      "closest_at": 444
+    }
+  },
+  "v11-right": {
+    "verdict": "orbital capture over the observed interval",
+    "entry": 246,
+    "exit": null,
+    "restricted_at": null,
+    "dwell": 1154,
+    "closest": 3.245568827691482,
+    "closest_at": 300,
+    "window_end": 1400,
+    "max_inside": 13.512719438261115,
+    "signed_turns": 2.283925099050018,
+    "turn_interval": [
+      246,
+      1400
+    ],
+    "aperture_floor": 0.9339888809896323,
+    "confirm_fraction": 1.0,
+    "separation_at_end": 7.891395525074533,
+    "final_time": 1400,
+    "raw_pair_all": true,
+    "subcell_pair_all": true,
+    "max_relative_energy": 0.00020928674285913829,
+    "max_relative_norm": 6.332045998647118e-12,
+    "max_high_k": 1.3361914564401698e-15,
+    "off": {
+      "departs_at": 388,
+      "closest": 8.730050629636779,
+      "closest_at": 256
+    }
+  },
+  "v11-left": {
+    "verdict": "orbital capture over the observed interval",
+    "entry": 280,
+    "exit": null,
+    "restricted_at": null,
+    "dwell": 1120,
+    "closest": 0.30953715134177306,
+    "closest_at": 1366,
+    "window_end": 1400,
+    "max_inside": 9.913137341676176,
+    "signed_turns": -1.905407532138038,
+    "turn_interval": [
+      280,
+      842
+    ],
+    "aperture_floor": 0.9396169855841814,
+    "confirm_fraction": 0.8473609129814551,
+    "separation_at_end": 0.9530099841514039,
+    "final_time": 1400,
+    "raw_pair_all": true,
+    "subcell_pair_all": true,
+    "max_relative_energy": 0.00023689573954155385,
+    "max_relative_norm": 6.2981841963960505e-12,
+    "max_high_k": 2.4966630712633744e-16,
+    "off": {
+      "departs_at": 392,
+      "closest": 7.047677930690972,
+      "closest_at": 258
+    }
+  },
+  "v20-right": {
+    "verdict": "flythrough",
+    "entry": 176,
+    "exit": 318,
+    "restricted_at": 920,
+    "dwell": 140,
+    "closest": 4.858448258448694,
+    "closest_at": 208,
+    "window_end": 316,
+    "max_inside": 14.929853576309926,
+    "signed_turns": 0.366907968439997,
+    "turn_interval": [
+      176,
+      316
+    ],
+    "aperture_floor": 0.9551103170625242,
+    "confirm_fraction": 0.8490566037735849,
+    "separation_at_end": 57.09207756405305,
+    "final_time": 1400,
+    "raw_pair_all": true,
+    "subcell_pair_all": true,
+    "max_relative_energy": 0.00024905529914021063,
+    "max_relative_norm": 6.31361629643834e-12,
+    "max_high_k": 2.003918331732078e-15,
+    "off": {
+      "departs_at": 236,
+      "closest": 8.325083827842773,
+      "closest_at": 156
+    }
+  },
+  "v20-left": {
+    "verdict": "flythrough",
+    "entry": 198,
+    "exit": 340,
+    "restricted_at": null,
+    "dwell": 140,
+    "closest": 2.616186001318684,
+    "closest_at": 236,
+    "window_end": 338,
+    "max_inside": 14.645990619247872,
+    "signed_turns": -0.6128204123801759,
+    "turn_interval": [
+      198,
+      338
+    ],
+    "aperture_floor": 0.9593694239517354,
+    "confirm_fraction": 0.7,
+    "separation_at_end": 65.30654959320141,
+    "final_time": 1400,
+    "raw_pair_all": true,
+    "subcell_pair_all": true,
+    "max_relative_energy": 0.00021108463706132063,
+    "max_relative_norm": 6.3011817985625385e-12,
+    "max_high_k": 8.977434635116923e-16,
+    "off": {
+      "departs_at": 240,
+      "closest": 7.427369198133712,
+      "closest_at": 158
+    }
+  }
+}

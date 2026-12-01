@@ -1,0 +1,43 @@
+{
+  "experiment": "Vortex-Induced Centrifugal Oscillon Fission Audit in 2+1D Coupled phi^6 + Gross-Pitaevskii PDE",
+  "date_sealed": "2026-12-01",
+  "pde": {
+    "scalar": "d_tt phi = lap(phi) + phi*(-1 + phi^2*(1 - 1.08*phi^2) - 2*g*|psi|^2)",
+    "superfluid": "i d_t psi = [-0.5*lap + u*(|psi|^2 - 1) + g*phi^2] psi",
+    "u": 0.05,
+    "g": 0.05,
+    "n0": 1.0,
+    "xi": 3.16227766017,
+    "bar_checkpoint": "Age-80,000 verified rotating m=2 phi^6 oscillon bar (wide.bin L=256 dx=0.5; fine.bin dx=0.25)"
+  },
+  "fission_scoring_criteria": {
+    "numerical_pass": "intact == 1 (exact vortex core count and sum_q == 0), max_rel_H < 0.002 (fine < 1e-4), max_rel_N < 1e-8",
+    "true_fission_1_to_2": "Single bar splits into n_lumps == 2 disconnected islands (smoothed E > 0.05) that persist for >= 500 time units after separation with sep12 > 25.0, E1 >= 25.0, E2 >= 20.0, E1 + E2 >= 65.0 (>= 72% of initial scalar energy, proving bound 2-oscillon fission rather than dispersive radiation), and both daughters compact (Etight/E >= 0.85)."
+  },
+  "predictions": {
+    "F0_null_controls": {
+      "statement": "Uncoupled (g=0) and zero-winding erased-phase (g=0.05, psi=|psi|) controls at v=0.28, b=+10 never fission: n_lumps == 1 throughout, E2 == 0, E1 > 80, cores == 0 in erased mode.",
+      "falsified_if": "Either null control produces n_lumps >= 2 or loses > 15% of scalar energy from lump 1."
+    },
+    "F1_isolated_single_vortex_fission": {
+      "statement": "A second vortex is NOT required: launching one CW bar (v in {0.24, 0.28, 0.32}, b in [6, 14]) past ONE isolated +1 vortex at (0,0) (antipodal -1 partner at (-128,0)) over-spins the bar past L20 > +40 and alpha2 > 0.80, causing true 1-into-2 centrifugal fission into TWO compact, long-lived daughter oscillons (E1 >= 25, E2 >= 20, E1+E2 >= 65, sep12 > 25 sustained >= 500 time units) while the catalytic +1 vortex survives 100% intact.",
+      "falsified_if": "Either (a) no isolated 1-vortex encounter in the sweep fissions into 2 lumps, OR (b) the missing ~34 energy units disperse into waves instead of forming a second compact daughter oscillon (E2 < 20 or E1+E2 < 65)."
+    },
+    "F2_asymmetry_and_spin_to_orbit_conversion": {
+      "statement": "Fission is asymmetric (E1 != E2, predicted ~48-56 and ~28-38 because tidal shear breaks 180-deg bar symmetry), and both daughter oscillons emerge nearly round and low-spin (|L1|, |L2| < 5, alpha2 < 0.25 after separation), converting the bar's pumped spin (L28 ~ +50..+110) into relative translational/orbital separation of the two daughters.",
+      "falsified_if": "Daughters are strictly 50/50 symmetric (|E1 - E2| < 2) OR either daughter retains strong spin (|L| > 10, alpha2 > 0.35) long after separation."
+    },
+    "F3_chiral_spin_selectivity": {
+      "statement": "Flipping ONLY the incoming bar spin from CW (-1) to CCW (+1) on the same right-side +1 vortex fission lane suppresses or shifts fission (CW fissions more readily than co-rotating CCW because CW absorbs a much larger reverse-spin impulse from the +1 vortex).",
+      "falsified_if": "CW and CCW produce identical fission timing and identical daughter energies (within 5%) on the same lane."
+    },
+    "F4_sharp_stretch_cliff": {
+      "statement": "Across the (v, b) sweep, there is a clean threshold in peak quadrupole stretch (alpha2_peak around 0.80-0.86) and peak angular momentum (L20_peak > +40) separating intact spin-flipped bars (n_lumps == 1) from fissioned daughter pairs (n_lumps == 2).",
+      "falsified_if": "Fission occurs without exceeding alpha2_peak > 0.75 or shows no monotonic threshold separating intact vs split runs."
+    },
+    "F5_fine_grid_and_open_box_verification": {
+      "statement": "The primary isolated 1-vortex fission hit survives BOTH (a) halved-grid / quartered-timestep verification (1024x1024, L=256, dx=0.25, dt=0.0125) AND (b) doubled periodic box verification (1024x1024, L=512, dx=0.5, dt=0.05) with true 1-into-2 fission, daughter energies matching within 10%, sustained sep12 > 25, intact vortices, and max_rel_H < 1e-4 on dx=0.25.",
+      "falsified_if": "Fission vanishes (recombines or never splits) on either the dx=0.25 fine grid or the L=512 doubled box."
+    }
+  }
+}

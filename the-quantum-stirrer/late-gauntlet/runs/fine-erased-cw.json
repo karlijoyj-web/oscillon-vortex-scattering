@@ -1,0 +1,40 @@
+{
+  "case": "cw",
+  "length": 256,
+  "dx": 0.25,
+  "dt": 0.0125,
+  "end": 1480,
+  "sample": 5,
+  "engine": "MetalStep",
+  "bars": [
+    [
+      14.0,
+      -12.0,
+      0.32,
+      "cw"
+    ],
+    [
+      -1.5,
+      -84.0,
+      0.2,
+      "cw"
+    ]
+  ],
+  "mode": "erased",
+  "cores": [
+    [
+      1,
+      0.0,
+      24.0
+    ],
+    [
+      -1,
+      -128.0,
+      24.0
+    ]
+  ],
+  "radius": 22.0,
+  "preparation_residual": 5.437093932361952e-11,
+  "cpu_after": null,
+  "threads": null
+}

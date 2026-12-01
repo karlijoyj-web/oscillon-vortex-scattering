@@ -1,0 +1,25 @@
+{
+  "spin": "cw",
+  "mode": "on",
+  "dx": 0.5,
+  "dt": 0.05,
+  "length": 512,
+  "end": 1400,
+  "sample": 10,
+  "prep_residual": 5.177692550016122e-11,
+  "engine": "ParallelStep",
+  "threads": 3,
+  "bar": [
+    10.0,
+    -36.0
+  ],
+  "speed": 0.28,
+  "target": [
+    0.0,
+    0.0
+  ],
+  "partner": [
+    -256.0,
+    0.0
+  ]
+}
